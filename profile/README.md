@@ -1,17 +1,16 @@
-# 🤖 Smart Kingo Bot
+# 🤖 Agentic Kingobot
 
-**스마트 킹고 봇(Smart Kingo Bot)** 에 오신 것을 환영합니다!  
+** 에이전틱 킹고봇(Agentic Kingobot)** 에 오신 것을 환영합니다!  
 이 프로젝트는 **캡스톤 디자인 8팀**의 성과물입니다.
 
 ## 🚀 소개
 
-- 스마트 로봇을 개발하여 다양한 작업을 자동화
-- 협업을 통한 혁신적인 솔루션 구현
+- 기존 킹고봇을 강화하여 다양한 작업을 자동화 & LLM 기능 추가.
 
 ## 📂 주요 프로젝트
 
-- 저장소에서 최신 코드를 확인하세요
+- 저장소에서 최신 코드를 확인하세요.
 
 ## 🌐 링크
 
-- [GitHub 조직 페이지](https://github.com/smart-kingo-bot)
+- [GitHub 조직 페이지](https://github.com/agentic-kingobot)
