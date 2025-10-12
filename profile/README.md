@@ -1,16 +1,19 @@
 # 🤖 Agentic Kingobot
 
-** 에이전틱 킹고봇(Agentic Kingobot)** 에 오신 것을 환영합니다!  
-이 프로젝트는 **캡스톤 디자인 8팀**의 성과물입니다.
+Welcome to Agentic Kingobot —
+the official project by Capstone Design Team 8 🎓
 
-## 🚀 소개
+# 🚀 What Is It?
 
-- 기존 킹고봇을 강화하여 다양한 작업을 자동화 & LLM 기능 추가.
+Agentic Kingobot is a turbo-charged upgrade of the original Kingo Bot —
+now packed with LLM-powered intelligence 🧠 and workflow automation ⚙️
+to make student life and campus tasks smoother than ever.
 
-## 📂 주요 프로젝트
+# 📂 Check Out the Code
 
-- 저장소에서 최신 코드를 확인하세요.
+We’re constantly pushing updates and new features —
+head over to the repos to see what’s brewing 🔥
 
-## 🌐 링크
+# 🌐 Find Us Here
 
-- [GitHub 조직 페이지](https://github.com/agentic-kingobot)
+👉 [GitHub Organization Page](https://github.com/agentic-kingobot)
